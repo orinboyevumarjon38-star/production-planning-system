@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: .
+    image: orinboyevumarjon38-star/production-planning-system:1.0
+    ports:
+      - "8000:8000"
+    volumes:
+      - plandata:/data
+    restart: always
+volumes:
+  plandata:
